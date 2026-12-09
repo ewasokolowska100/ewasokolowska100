@@ -9,7 +9,7 @@ I build small web apps and simple messaging integrations.
 **RSVP Eventi** — a small RSVP and event reminder service for weddings and parties.
 
 - Transactional messages only (no marketing)
-- Italy only
+- Recipients in Italy
 - Built with PHP
 - Work in progress
 
